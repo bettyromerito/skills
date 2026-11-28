@@ -1,0 +1,124 @@
+{
+  "formato": "9:16",
+  "fps": 24,
+  "fondo": "#F4EFE6",
+  "personajes": {
+    "tu": {
+      "accesorio": "gorra",
+      "acento": "#C0392B"
+    },
+    "jefe": {
+      "accesorio": "lentes",
+      "acento": "#2E86C1"
+    }
+  },
+  "escenas": [
+    {
+      "duracion": 2.5,
+      "texto": "¿Y si fueras 10 veces más rápido?",
+      "efecto": "zoom_in",
+      "acciones": [
+        {
+          "personaje": "tu",
+          "pose": "parado",
+          "x": 0.5,
+          "expresion": "sorpresa"
+        }
+      ]
+    },
+    {
+      "duracion": 3,
+      "texto": "Llegas al trabajo antes de salir de casa",
+      "efecto": "velocidad",
+      "objetos": [
+        {
+          "tipo": "edificio",
+          "x": 0.85,
+          "ancho": 0.25,
+          "alto": 0.4,
+          "color": "#5D6D7E",
+          "tam": 0.06
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "tu",
+          "pose": "correr",
+          "x": 0.05,
+          "hacia_x": 0.65,
+          "expresion": "feliz"
+        }
+      ]
+    },
+    {
+      "duracion": 3,
+      "texto": "Tu jefe no entiende nada",
+      "acciones": [
+        {
+          "personaje": "jefe",
+          "pose": "pensar",
+          "x": 0.3,
+          "mira": 1,
+          "expresion": "sorpresa"
+        },
+        {
+          "personaje": "tu",
+          "pose": "saludar",
+          "x": 0.72,
+          "mira": -1,
+          "expresion": "feliz"
+        }
+      ],
+      "sonidos": [
+        {
+          "tipo": "brillo",
+          "en": 0.9,
+          "volumen": 0.8
+        },
+        {
+          "tipo": "boing",
+          "en": 1.8,
+          "volumen": 0.6
+        }
+      ]
+    },
+    {
+      "duracion": 3,
+      "texto": "Pero el reloj también va 10 veces más lento...",
+      "fondo": "#1B1F3B",
+      "color_texto": "#FFFFFF",
+      "vineta": true,
+      "efecto": "temblor",
+      "objetos": [
+        {
+          "tipo": "reloj",
+          "x": 0.8,
+          "y": 0.42,
+          "tam": 0.06,
+          "velocidad": 0.1
+        }
+      ],
+      "acciones": [
+        {
+          "personaje": "tu",
+          "pose": "asustado",
+          "x": 0.5,
+          "expresion": "miedo"
+        }
+      ]
+    },
+    {
+      "duracion": 2.5,
+      "texto": "¿Lo aceptarías?",
+      "efecto": "zoom_out",
+      "acciones": [
+        {
+          "personaje": "tu",
+          "pose": "saltar",
+          "x": 0.5,
+          "expresion": "decidido"
+        }
+      ]
+    }
+  ]
+}

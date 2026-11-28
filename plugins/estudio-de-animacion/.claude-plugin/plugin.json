@@ -1,0 +1,18 @@
+{
+  "name": "estudio-de-animacion",
+  "description": "Estudio de Animación de Betty Romerito: stickman, motion graphics y microdramas con IA. Revisa tu equipo, instala lo que falta y te deja elegir qué video hacer.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Betty Romerito",
+    "url": "https://bettyromerito.com"
+  },
+  "homepage": "https://bettyromerito.com",
+  "keywords": [
+    "animación",
+    "video",
+    "stickman",
+    "motion graphics",
+    "microdrama"
+  ],
+  "license": "LicenseRef-Betty-Romerito"
+}

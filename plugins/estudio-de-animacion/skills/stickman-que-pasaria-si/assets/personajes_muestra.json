@@ -1,0 +1,148 @@
+{
+  "formato": "16:9",
+  "fps": 24,
+  "fondo": "#F4EFE6",
+  "personajes": {
+    "tu": {
+      "accesorio": "gorra",
+      "acento": "rojo"
+    },
+    "chica": {
+      "pelo": "coleta",
+      "color_pelo": "castaño",
+      "ojos": "verde",
+      "pestañas": true,
+      "ropa": "falda",
+      "color_ropa": "morado",
+      "acento": "morado"
+    },
+    "rizos": {
+      "pelo": "rizos",
+      "color_pelo": "pelirrojo",
+      "ojos": "azul",
+      "ropa": "camiseta",
+      "color_ropa": "verde",
+      "acento": "verde",
+      "accesorio": "auriculares"
+    },
+    "cientifica": {
+      "pelo": "moño",
+      "color_pelo": "rubio",
+      "pestañas": true,
+      "ojos": "marrón",
+      "ropa": "bata",
+      "accesorio": "lentes",
+      "acento": "azul"
+    },
+    "reina": {
+      "pelo": "melena",
+      "color_pelo": "negro",
+      "pestañas": true,
+      "ojos": "morado",
+      "ropa": "vestido",
+      "color_ropa": "#E77FB3",
+      "accesorio": "corona",
+      "acento": "rosa"
+    },
+    "heroe": {
+      "pelo": "punta",
+      "color_pelo": "azul",
+      "ojos": "dorado",
+      "ropa": "capa",
+      "color_ropa": "rojo",
+      "acento": "rojo"
+    },
+    "nina": {
+      "pelo": "dos_coletas",
+      "color_pelo": "rubio",
+      "pestañas": true,
+      "ropa": "vestido",
+      "color_ropa": "celeste",
+      "accesorio": "lazo",
+      "acento": "rosa"
+    },
+    "chico": {
+      "pelo": "corto",
+      "color_pelo": "castaño",
+      "ojos": "marrón",
+      "ropa": "camiseta",
+      "color_ropa": "naranja",
+      "accesorio": "bufanda",
+      "acento": "amarillo"
+    }
+  },
+  "escenas": [
+    {
+      "duracion": 3,
+      "texto": "Personajes de muestra",
+      "color_texto": "#FFD23F",
+      "sonido_auto": false,
+      "acciones": [
+        {
+          "personaje": "tu",
+          "pose": "saludar",
+          "x": 0.065,
+          "mira": 1,
+          "expresion": "feliz",
+          "escala": 1.1
+        },
+        {
+          "personaje": "chica",
+          "pose": "parado",
+          "x": 0.189,
+          "mira": 1,
+          "expresion": "normal",
+          "escala": 1.1
+        },
+        {
+          "personaje": "rizos",
+          "pose": "señalar",
+          "x": 0.313,
+          "mira": 1,
+          "expresion": "sorpresa",
+          "escala": 1.1
+        },
+        {
+          "personaje": "cientifica",
+          "pose": "pensar",
+          "x": 0.437,
+          "mira": 1,
+          "expresion": "decidido",
+          "escala": 1.1
+        },
+        {
+          "personaje": "reina",
+          "pose": "parado",
+          "x": 0.561,
+          "mira": -1,
+          "expresion": "normal",
+          "escala": 1.1
+        },
+        {
+          "personaje": "heroe",
+          "pose": "celebrar",
+          "x": 0.685,
+          "mira": -1,
+          "expresion": "enojado",
+          "escala": 1.1
+        },
+        {
+          "personaje": "nina",
+          "pose": "saltar",
+          "x": 0.809,
+          "mira": -1,
+          "expresion": "feliz",
+          "escala": 1.1
+        },
+        {
+          "personaje": "chico",
+          "pose": "parado",
+          "x": 0.933,
+          "mira": -1,
+          "expresion": "triste",
+          "escala": 1.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "betty-skills",
+  "owner": {
+    "name": "Betty Romerito",
+    "url": "https://bettyromerito.com"
+  },
+  "metadata": {
+    "description": "Skills de Claude de Betty Romerito para creadores de contenido en español.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "estudio-de-animacion",
+      "source": "./plugins/estudio-de-animacion",
+      "description": "Estudio de Animación: stickman, motion graphics y microdramas con IA. Revisa tu equipo, instala lo que falta y te deja elegir qué video hacer.",
+      "version": "1.0.0",
+      "category": "video",
+      "keywords": ["animación", "video", "stickman", "motion graphics", "microdrama", "shorts", "reels", "tiktok"]
+    }
+  ]
+}
