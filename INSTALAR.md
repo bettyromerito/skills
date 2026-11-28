@@ -22,7 +22,7 @@ Claude lo instala y te guía. Cuando se abra el navegador, inicia sesión con tu
 En Claude Code, escribe:
 
 ```
-/plugin marketplace add bettyromerito/betty-skills
+/plugin marketplace add bettyromerito/skills
 ```
 
 ## Paso 3. Instalar el estudio
